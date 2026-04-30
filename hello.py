@@ -1,4 +1,5 @@
 def saluer(nom: str) -> str:
+    # Cette fonction prend un nom en entrée et retourne un message de salutation.
     return f"Bonjour, ceci est un test! {nom}"
 
 
